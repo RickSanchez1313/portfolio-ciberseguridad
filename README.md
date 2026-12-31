@@ -1,14 +1,12 @@
-# Portfolio de ciberseguridad — <TU NOMBRE Y APELLIDOS>
+# Portfolio de ciberseguridad — Jaime Campos Villar
 
-Hola, soy **<TU NOMBRE>**, de **<TU PAÍS>**. Estoy aprendiendo ciberseguridad ofensiva y defensiva (pentesting y análisis forense) en laboratorios propios y en plataformas legales como Hack The Box. Mi objetivo a corto plazo es la certificación **eJPT** y, después, PNPT y OSCP.
+Hola, soy **Jaime Campos Villar**, de **España**. Estoy aprendiendo ciberseguridad ofensiva y defensiva (pentesting y análisis forense) en laboratorios propios y en plataformas legales como Hack The Box. Mi objetivo a corto plazo es la certificación **eJPT** y, después, PNPT y OSCP.
 
 Aquí documento lo que voy aprendiendo: write-ups de retos ya retirados, guías que he escrito para mi laboratorio y mi plan de estudio.
 
 | | |
 |---|---|
-| Hack The Box | <ENLACE A TU PERFIL PÚBLICO DE HTB> |
-| LinkedIn / blog | <ENLACE (opcional)> |
-| Contacto | <CORREO DE CONTACTO (opcional)> |
+| Hack The Box | [Perfil público](https://app.hackthebox.com/users/4110027) |
 
 ## Contenido
 
@@ -39,7 +37,7 @@ Informes completos en PDF: [Meow y Cap](writeups/Informe_HTB_Meow_Cap.pdf) · [B
 
 ## Mi laboratorio
 
-- Kali Linux, Ubuntu, Metasploitable2, Windows 11 y Whonix en VirtualBox, en una red aislada *solo anfitrión*.
+- Kali Linux, Ubuntu, Metasploitable2, Windows 11 y Whonix en VirtualBox, en una red interna aislada de VirtualBox.
 - Las pruebas de ataque se hacen **solo** contra mis propias máquinas virtuales o contra plataformas que lo autorizan (Hack The Box, TryHackMe, OverTheWire).
 
 ## Aviso legal y ética
